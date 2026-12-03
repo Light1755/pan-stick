@@ -4,7 +4,7 @@ PanStick is an original, private, offline-first Flutter app for **pan sticking-e
 
 ## Originality
 
-Existing cookware-care articles explain sticking; cast-iron apps track seasoning; appliance trackers track warranty/service; PanPilot requires smart thermal hardware. PanStick focuses on a single sticking event, conservative safe retry vs permanent damage, and local repeat-pattern memory. See `../../research/2026-12-02-pan-stick.md` for actual research sources and limitations. No unprecedentedness claim is made.
+Existing cookware-care articles explain sticking; cast-iron apps track seasoning; appliance trackers track warranty/service; PanPilot requires smart thermal hardware. PanStick focuses on a single sticking event, conservative safe retry vs permanent damage, and local repeat-pattern memory. See `docs/originality-research.md` for actual research sources and limitations. No unprecedentedness claim is made.
 
 ## Features
 
@@ -76,6 +76,10 @@ flutter build apk --release
 # Production Flutter Web
 flutter build web --release
 # output: build/web
+
+# GitHub Pages project path
+flutter build web --release --base-href /pan-stick/
+# publish build/web to gh-pages root; https://light1755.github.io/pan-stick/
 ```
 
 ## Persistence and privacy
@@ -93,7 +97,9 @@ General cookware guidance only. **Not medical, legal, warranty, or food-safety a
 
 ## Publishing
 
-GitHub publication is separate from local development. No GitHub URL is invented. Publication remains PENDING unless an authorized remote is created/used and remote commit/files are verified. See `daily-flutter-apps/publication-queue.json`.
+GitHub repository: `https://github.com/Light1755/pan-stick`.
+
+Source branch `master`; Web branch `gh-pages`; Web URL `https://light1755.github.io/pan-stick/`; Android release `https://github.com/Light1755/pan-stick/releases/tag/v1.0.0`; APK `https://github.com/Light1755/pan-stick/releases/download/v1.0.0/app-release.apk`. Remote source, Web `200`, Pages `built`, release asset `200`, and asset size `50231063` were verified. No secrets committed.
 
 ## Known limitations
 
